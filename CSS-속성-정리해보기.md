@@ -1,7 +1,13 @@
 ### 정리 할 때 내용과 사용방법 모두 정리할 것!
 - 코드의 경우 backtick 사용하면 가능
 
+- 에디터
 ![image](https://github.com/user-attachments/assets/7143b62f-e42d-4b79-a043-73e31bdde391)
+
+- 적용시
+```css
+[코드내용]
+```
 
 #### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
 - ..
