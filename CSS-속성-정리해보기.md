@@ -1,3 +1,6 @@
+### 정리 할 때 내용과 사용방법 모두 정리할 것!
+
+
 #### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
 - ..
 - ..
