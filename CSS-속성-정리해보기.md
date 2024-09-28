@@ -1,26 +1,27 @@
-#### display
-- inline : 
-- inline-block : 
-- block : 
-- flex : 
-- inline-flex :
+#### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
+- ..
+- ..
 
-#### flex
-- flex-direction : 
-- justify-content : 
-- align-items : 
+#### display 관련 속성 정리 (inline, inline-block, block, flex, inline-flex 등)
+- ..
+- ..
 
-#### box-sizing 
-- border-box :
+#### flex 관련 속성 정리 (flex-direction, justify-content, align-items 등)
+- ..
+- .. 
 
-#### margin
-- Wpx Xpx Ypx Zpx : 
+#### box-sizing 은 왜 쓰는걸까요?
+- ..
 
-#### background
-- 속성이 많으니 알아서 정리
+#### margin, padding 사용 방법과 의미
+- ..
 
-#### 폰트 관련
- 
+#### background 관련된 속성 '모두' 정리 (축약형 포함)
+- ..
+
+#### 폰트 관련 속성 정리
+- ..
+
 
 -------- 
 기타 생각나는대로 추가해서 정리
