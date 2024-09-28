@@ -19,8 +19,10 @@
 #### background 관련된 속성 '모두' 정리 (축약형 포함)
 - ..
 
-#### 폰트 관련 속성 정리
+#### 폰트 관련 속성 정리 (font-size, font-weight, color 등)
 - ..
+
+#### border 관련 속성 정리 (border, border-radius 등)
 
 #### css에서 reset은 왜 필요한가?
 - ..
