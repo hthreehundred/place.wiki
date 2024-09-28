@@ -23,6 +23,7 @@
 - ..
 
 #### border 관련 속성 정리 (border, border-radius 등)
+- ..
 
 #### css에서 reset은 왜 필요한가?
 - ..
