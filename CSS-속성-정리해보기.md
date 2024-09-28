@@ -2,11 +2,12 @@
 - 코드의 경우 backtick 사용하면 가능
 
 - 에디터
-![image](https://github.com/user-attachments/assets/7143b62f-e42d-4b79-a043-73e31bdde391)
+![image](https://github.com/user-attachments/assets/002f2e1b-5f4d-4bee-878a-f68dbc573a7d)
 
 - 적용시
 ```css
 [코드내용]
+background-color: #eee;
 ```
 
 #### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
