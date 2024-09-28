@@ -11,6 +11,8 @@
 background-color: #eee;
 ```
 
+----
+
 #### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
 - ..
 - ..
