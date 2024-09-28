@@ -2,6 +2,7 @@
 - 코드의 경우 backtick 사용하면 가능
 
 - 에디터
+
 ![image](https://github.com/user-attachments/assets/002f2e1b-5f4d-4bee-878a-f68dbc573a7d)
 
 - 적용시
