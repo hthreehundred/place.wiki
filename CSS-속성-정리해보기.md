@@ -18,7 +18,13 @@ background-color: #eee;
 - ..
 
 #### display 관련 속성 정리 (inline, inline-block, block, flex, inline-flex 등)
-- ..
+- inline-block > 
+![image](https://github.com/user-attachments/assets/b08d6e98-a9d7-49b7-a70d-cc48a935d147)
+- block > 
+![image](https://github.com/user-attachments/assets/417f4e6f-fc81-47a7-af24-512eae20a3eb)
+- flex > 
+![image](https://github.com/user-attachments/assets/c9bc2c79-24a3-47a4-ab56-fce514f1f2d3)
+
 - ..
 
 #### flex 관련 속성 정리 (flex-direction, justify-content, align-items 등)
