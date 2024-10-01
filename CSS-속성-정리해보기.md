@@ -12,7 +12,7 @@ background-color: #eee;
 ```
 
 ----
-
+## 텍스트로도 반드시 정리할 것. 하는 것도 중요하지만 개념 이해 중요.
 #### position 관련 속성 정리 (static, relative, absolute, fixed, sticky 등)
 - ..
 - ..
