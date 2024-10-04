@@ -57,9 +57,9 @@ column > div 내 세로로
 - 고정적인 px 아닌 반응형 등 기기에 다른 해상도 차이가 있어서 .. ?패딩 마진등 해당 px 만 제어하면 100%로 사용가능한 이유 ?
 
 #### margin, padding 사용 방법과 의미
-- margin: 제어하려는 div 의 바깥영역 제어 
+- margin: 제어하려는 div 의 바깥영역 제어 <br>
 ![image](https://github.com/user-attachments/assets/6f9164e8-b676-4a95-80a8-cb7f13dc1670)
-중간 div에만 margin: 10px;
+<br>중간 div에만 margin: 10px;
 
 -padding: div 컨텐츠랑 테두리 사이의 공간 제어
 ![image](https://github.com/user-attachments/assets/4b92e4aa-8353-43d5-958e-d7a75f8894b7)
