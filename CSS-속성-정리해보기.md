@@ -26,9 +26,12 @@ background-color: #eee;
 ![image](https://github.com/user-attachments/assets/c9bc2c79-24a3-47a4-ab56-fce514f1f2d3)
 - grid<br>
 ![image](https://github.com/user-attachments/assets/23054f47-5f53-4518-90ef-b670f9fe387f)
+<br>
 inline-flex 와의 차이점은 각 div별 로우를 100%로 자리잡는 것 ?
+<br>
 - inline-flex<br>
 ![image](https://github.com/user-attachments/assets/c816359b-c661-4c57-abc9-d0a31df1e77c)
+<br>
 .flex {
     display: inline-flex;
     flex-direction: column;
